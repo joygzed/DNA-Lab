@@ -1,0 +1,112 @@
+----- Strand #1 -----
+Strand:              GATTACA
+Length:              7
+Count A/C/G/T:       3 / 1 / 1 / 2
+GC content:          28.57%
+Complement:          CTAATGT
+Reverse:             ACATTAG
+Reverse complement:  TGTAATC
+RNA (transcribed):   GAUUACA
+Times "ATA" appears: 0
+First gene:          (none found)
+Palindromic site:    no
+
+----- Strand #2 -----
+Strand:              CCATGAAATTTGGGTAGCC
+Length:              19
+Count A/C/G/T:       5 / 4 / 5 / 5
+GC content:          47.37%
+Complement:          GGTACTTTAAACCCATCGG
+Reverse:             CCGATGGGTTTAAAGTACC
+Reverse complement:  GGCTACCCAAATTTCATGG
+RNA (transcribed):   CCAUGAAAUUUGGGUAGCC
+Times "ATA" appears: 0
+First gene:          ATGAAATTTGGGTAG
+Palindromic site:    no
+
+----- Strand #3 -----
+Strand:              GAATTC
+Length:              6
+Count A/C/G/T:       2 / 1 / 1 / 2
+GC content:          33.33%
+Complement:          CTTAAG
+Reverse:             CTTAAG
+Reverse complement:  GAATTC
+RNA (transcribed):   GAAUUC
+Times "ATA" appears: 0
+First gene:          (none found)
+Palindromic site:    YES
+
+----- Strand #4 -----
+Strand:              ATGCTAGAAATAA
+Length:              13
+Count A/C/G/T:       7 / 1 / 2 / 3
+GC content:          23.08%
+Complement:          TACGATCTTTATT
+Reverse:             AATAAAGATCGTA
+Reverse complement:  TTATTTCTAGCAT
+RNA (transcribed):   AUGCUAGAAAUAA
+Times "ATA" appears: 1
+First gene:          (none found)
+Palindromic site:    no
+
+----- Strand #5 -----
+Strand:              GGCTAGCTAG
+Length:              10
+Count A/C/G/T:       2 / 2 / 4 / 2
+GC content:          60.00%
+Complement:          CCGATCGATC
+Reverse:             GATCGATCGG
+Reverse complement:  CTAGCTAGCC
+RNA (transcribed):   GGCUAGCUAG
+Times "ATA" appears: 0
+First gene:          (none found)
+Palindromic site:    no
+
+----- Strand #6 -----
+Strand:              ATGCCCTAA
+Length:              9
+Count A/C/G/T:       3 / 3 / 1 / 2
+GC content:          44.44%
+Complement:          TACGGGATT
+Reverse:             AATCCCGTA
+Reverse complement:  TTAGGGCAT
+RNA (transcribed):   AUGCCCUAA
+Times "ATA" appears: 0
+First gene:          ATGCCCTAA
+Palindromic site:    no
+
+----- Strand #7 -----
+Strand:              ATGCGGAAATGA
+Length:              12
+Count A/C/G/T:       5 / 1 / 4 / 2
+GC content:          41.67%
+Complement:          TACGCCTTTACT
+Reverse:             AGTAAAGGCGTA
+Reverse complement:  TCATTTCCGCAT
+RNA (transcribed):   AUGCGGAAAUGA
+Times "ATA" appears: 0
+First gene:          ATGCGGAAATGA
+Palindromic site:    no
+
+----- Strand #8 -----
+Strand:              ATGAAATAG
+Length:              9
+Count A/C/G/T:       5 / 0 / 2 / 2
+GC content:          22.22%
+Complement:          TACTTTATC
+Reverse:             GATAAAGTA
+Reverse complement:  CTATTTCAT
+RNA (transcribed):   AUGAAAUAG
+Times "ATA" appears: 1
+First gene:          ATGAAATAG
+Palindromic site:    no
+
+===== Comparing strand #1 to the others =====
+#1 vs #2: common prefix = "", differences = -1 (-1 means different lengths)
+#1 vs #3: common prefix = "GA", differences = -1 (-1 means different lengths)
+#1 vs #4: common prefix = "", differences = -1 (-1 means different lengths)
+#1 vs #5: common prefix = "G", differences = -1 (-1 means different lengths)
+#1 vs #6: common prefix = "", differences = -1 (-1 means different lengths)
+#1 vs #7: common prefix = "", differences = -1 (-1 means different lengths)
+#1 vs #8: common prefix = "", differences = -1 (-1 means different lengths)
